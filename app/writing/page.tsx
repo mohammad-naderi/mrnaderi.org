@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageIntro, SiteFooter, SiteHeader } from "@/components/site";
 import { writings } from "@/data/writing";
 
@@ -38,6 +39,9 @@ export default function WritingPage() {
                     {essay.href ? <a href={essay.href}>{essay.title}</a> : essay.title}
                   </h2>
                   <p>{essay.text}</p>
+                  {essay.translationHref ? (
+                    <p className="essay-translation-link"><Link href={essay.translationHref} lang="fa" dir="rtl">نسخهٔ فارسی ↗</Link></p>
+                  ) : null}
                 </div>
                 {essay.href ? (
                   <a className="essay-state" href={essay.href}>Read ↗</a>
