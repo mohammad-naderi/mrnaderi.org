@@ -34,6 +34,8 @@ export default function PersianPhilosophyPage() {
             <Link href="/philosophy">English</Link>
             <span aria-hidden="true">·</span>
             <Link href="/philosophy/persian/terms">واژه‌نامه</Link>
+            <span aria-hidden="true">·</span>
+            <Link href="/philosophy/persian/prometheus">جستار پرومته</Link>
           </div>
           <p className="eyebrow">فلسفه</p>
           <h1>نظریهٔ سامان</h1>
