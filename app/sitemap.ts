@@ -7,12 +7,14 @@ const routes = [
   "/philosophy",
   "/philosophy/persian",
   "/philosophy/persian/terms",
+  "/philosophy/persian/prometheus",
   "/writing",
   "/writing/what-is-a-truth",
   "/publications",
   "/teaching",
   "/about",
   "/about/persian",
+  "/cv",
   "/teaching/meaning-structure-determination",
   "/teaching/adventures-french-structuralism-course-notes",
   "/teaching/reading-deleuze-structuralism",
@@ -24,7 +26,6 @@ const routes = [
 export default function sitemap(): MetadataRoute.Sitemap {
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date("2026-08-29"),
     changeFrequency: route.startsWith("/teaching/") ? "monthly" : "weekly",
   }));
 }
