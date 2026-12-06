@@ -8,6 +8,13 @@ export type WritingEntry = {
 
 export const writings: WritingEntry[] = [
   {
+    id: "prometheus-and-the-whispers-of-being",
+    area: "Being · Impasse · Theory of Discipline",
+    title: "Prometheus and the Whispers of Being",
+    text: "Through the figure of Prometheus, this essay explores how disciplinary thought remains entangled with being, confronts the impasse of established representation, and pursues new consistency through composition.",
+    href: "https://mrnaderi.substack.com/p/prometheus-and-the-whispers-of-being",
+  },
+  {
     id: "absolute-and-possibility-of-truth",
     area: "Truth · Absolute · Theory of Discipline",
     title: "The Absolute and the Possibility of Truth",
