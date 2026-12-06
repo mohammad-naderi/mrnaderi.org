@@ -4,6 +4,7 @@ export type WritingEntry = {
   title: string;
   text: string;
   href?: string;
+  translationHref?: string;
 };
 
 export const writings: WritingEntry[] = [
@@ -13,6 +14,7 @@ export const writings: WritingEntry[] = [
     title: "Prometheus and the Whispers of Being",
     text: "Through the figure of Prometheus, this essay explores how disciplinary thought remains entangled with being, confronts the impasse of established representation, and pursues new consistency through composition.",
     href: "https://mrnaderi.substack.com/p/prometheus-and-the-whispers-of-being",
+    translationHref: "/philosophy/persian/prometheus",
   },
   {
     id: "absolute-and-possibility-of-truth",
