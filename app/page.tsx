@@ -174,6 +174,9 @@ export default function Home() {
                     {writing.href ? <a href={writing.href}>{writing.title}</a> : writing.title}
                   </h3>
                   <p>{writing.text}</p>
+                  {writing.translationHref ? (
+                    <p className="home-writing-translation-link"><Link href={writing.translationHref} lang="fa" dir="rtl">نسخهٔ فارسی ↗</Link></p>
+                  ) : null}
                 </div>
                 {writing.href ? (
                   <a className="home-writing-status" href={writing.href}>Read ↗</a>
